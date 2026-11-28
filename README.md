@@ -89,6 +89,7 @@ The current **5.x alpha** includes a Node.js 22+ runtime, local CLI, and authent
 
 ## Writing and research
 
+- **[pytest-glow-report](https://github.com/godhiraj-code/pytest-glow-report)** was featured in **[PyCoder’s Weekly #762](https://pycoders.com/issues/762)** (November 24, 2026), under Projects & Code.
 - **[The Automation Architect’s Playbook](https://www.dhirajdas.dev/automation-book):** a free guide to framework design, browser internals, failure analysis, and AI-assisted testing.
 - My writing on Waitless was featured in **[PyCoder’s Weekly #714](https://pycoders.com/issues/714)**.
 - My work on Starlight was selected for the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/godhiraj-code)**, a reference library that AI coding agents search for worked examples.
